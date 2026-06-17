@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --body: hsl(204, 43%, 93%);
+  --white: white;
+  --why: hsl(179, 47%, 52%);
+  --h1-sub: hsl(179, 62%, 43%);
+  --signup-h1p: hsl(71, 73%, 54%);
+  --para-price: hsl(0, 0%, 9%);
+}
+
+@font-face {
+  font-family: Karla;
+  src: url(Karla/Karla-VariableFont_wght.ttf);
+}
+
+body {
+  background-color: var(--body);
+  font-family: Karla;
+  font-size: 16px;
+  margin: 40px;
+}
+
+.entire {
+  display: grid;
+  max-width: 450px;
+  width: 100%;
+  grid-template-columns: repeat(1, 1fr);
+  margin: auto;
+}
+
+p {
+  color: var(--para-price);
+}
+
+.intro {
+  background-color: var(--white);
+  border-radius: 0.5rem 0.5rem 0rem 0rem;
+}
+
+.intro h1 {
+  color: var(--h1-sub);
+  margin: 1rem;
+}
+
+.intro h2 {
+  color: var(--signup-h1p);
+  margin: 1rem;
+}
+
+.intro p {
+  color: var(--para-price);
+  margin: 1rem;
+  line-height: 1.5;
+}
+
+.money {
+  background-color: var(--h1-sub);
+}
+
+.money h2 {
+  color: var(--white);
+  margin: 1rem;
+  font-weight: 700;
+}
+
+.money p {
+  color: white;
+  margin: 1rem;
+  font-weight: 400;
+}
+
+.money .sign-up {
+  display: block;
+  margin: 20px auto;
+  width: 80%;
+  color: black;
+  text-decoration: none;
+  text-align: center;
+  outline: 2px solid rgb(255, 255, 255);
+  outline-offset: 5px;
+
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+  background-color: var(--signup-h1p);
+  cursor: pointer;
+}
+
+.price {
+  color: aliceblue;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-right: 0.5rem;
+}
+
+.time {
+  color: var(--body);
+  font-weight: 400;
+}
+
+.end {
+  background-color: var(--why);
+  border-radius: 0rem 0rem 0.5rem 0.5rem;
+}
+
+.end h2 {
+  color: var(--white);
+  margin: 1rem 0rem 1rem 1rem;
+  font-weight: 700;
+}
+
+.end ul {
+  margin: 0rem 0rem 1rem 1rem;
+  list-style: none;
+  line-height: 1.5;
+  color: var(--white);
+  font-weight: 400;
+}
+
+@media screen and (min-width: 600px) {
+  .entire {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3 minmax(auto));
+    max-width: 850px;
+  }
+
+  .intro {
+    grid-column-start: 1;
+    grid-column-end: 3;
+  }
+
+  .end {
+    border-radius: 0rem 0rem 0.5rem 0rem;
+  }
+
+  .money {
+    border-radius: 0rem 0rem 0rem 0.5rem;
+  }
+}
